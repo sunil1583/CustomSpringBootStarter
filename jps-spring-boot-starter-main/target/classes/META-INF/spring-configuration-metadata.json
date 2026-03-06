@@ -1,0 +1,18 @@
+{
+  "groups": [
+    {
+      "name": "json-placeholder-service",
+      "type": "dev.danvega.jps.JsonPlaceholderServiceProperties",
+      "sourceType": "dev.danvega.jps.JsonPlaceholderServiceProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "json-placeholder-service.base-url",
+      "type": "java.lang.String",
+      "sourceType": "dev.danvega.jps.JsonPlaceholderServiceProperties",
+      "defaultValue": "https:\/\/jsonplaceholder.typicode.com"
+    }
+  ],
+  "hints": []
+}
